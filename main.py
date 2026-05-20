@@ -1,6 +1,7 @@
 # main.py
 
 print("=== TIENDA GOLD FADE ===")
+print("--------------------------")
 
 producto = "Pomada para cabello"
 precio = 35
